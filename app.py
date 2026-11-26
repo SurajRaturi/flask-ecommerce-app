@@ -61,7 +61,7 @@ def create_app():
         }
     }
 
-    CORS(app,resources={r"/*": {"origins": "http://127.0.0.1:5501"}})
+    CORS(app,resources={r"/*": {"origins":[ "http://127.0.0.1:5501","http://localhost:5173"]}})
 
 
     jwt=JWTManager(app)
