@@ -44,8 +44,8 @@ class userlogin(MethodView):
                 })
                 return {
                     "meassage":"Successfully Logged in",
-                    "Access token":access_token,
-                    "refersh token":refersh_token
+                    "Access_token":access_token,
+                    "refersh_token":refersh_token
                 }
         return {"message":"Invalid Credientials"},400
 @blp_3.route("/logout")
